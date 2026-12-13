@@ -1,5 +1,7 @@
 # K9HZ T41-EP V12 20W Power Amp
 
+![20 Watt Power Amp unpopulated board](<./Images/K9HZ_20W.png>)
+
 ## Builder's Guide
 
 This guide is intended to help you prepare for and build the **T41 V12 20W Power Amp**. It explains the board's purpose, highlights important V12 hardware details, and points you to the documents needed during assembly.

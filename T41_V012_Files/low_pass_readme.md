@@ -1,5 +1,7 @@
 # K9HZ T41-EP V12 Low Pass Filter (LPF)
 
+ ![Low Pass Filter Controller](<./Images/lpf_controller.jpg>)
+
 ## Builder's Guide
 
 This guide is intended to help you prepare for and build the **K9HZ

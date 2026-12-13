@@ -1,5 +1,7 @@
 # K9HZ T41-EP V12 Band Pass Filter (BPF)
 
+![Low Pass Filter](<./Images/lpf.jpg>)
+
 ## Builder's Guide
 
 This guide is intended to help you prepare for and build the **T41 V12

@@ -1,5 +1,7 @@
 # K9HZ T41-EP V12 Main Board
 
+![Main Board](<./Images/main.jpg>)
+
 ## Builder's Guide
 
 This guide is intended to help you prepare for and build the **T41 V12
