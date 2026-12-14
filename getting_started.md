@@ -22,19 +22,19 @@ Here are a list of tools you must or should have to make the build successful an
 
 **Disclosure** Some links below are affiliate links. As an affiliate, qualifying purchases will generate money for a 501(c)(3) organization called Youths on The Air at no additional cost to you.  See [youth-on-the-air](https://j62k.com/youth-on-the-air/) for more details.
 
-- Good soldering iron ( * ) or better a soldering station such as this [WEP 882D](https://www.amazon.com/WEP-882D-Soldering-Tweezers-Desoldering/dp/B0BX5KXBPD/)
-- Solder Paste - for using hot air on SMD parts [Wonderway Sn42/Bi58 T4 Lead Free Solder Paste No Clean, 138℃ Melting Point (30g)](https://www.amazon.com/dp/B0BLSJQPR6)
-- Solder Wick - To remove excess solder or for removing thru-hole parts [Desoldering Wick Braid Remover](https://www.amazon.com/dp/B094GZ6CPZ)
-- Good pair of tweezers - I like the curved tip [Precision Titanium Alloy Tweezers for Electronics Repair](https://www.amazon.com/dp/B0D6RRJNRQ)
--  Power Supply - You can use an ordinary power 12V supply, but I like to have something where I can control the max current in case I have a short.  [DE Regulated Power Supply](https://www.amazon.com/Adjustable-Switching-Regulated-Adjustments-Jesverty/dp/B09YSJQWRG)
-- [Circuit Board Holder](https://www.amazon.com/dp/B0F9SJGNWR) 
-- [Magnifying Lamp](https://www.amazon.com/dp/B0C5MC6QNW)
-- Decent Oscilloscope ( * ) - I have this [one](https://www.amazon.com/Siglent-Technologies-SDS1202X-Oscilloscope-Channels/dp/B06XZML6RD)  but cheaper would work too. 100Mhz or better (Ask what other people are using on the Group.io site)
-- [Nano VNA ](https://www.amazon.com/AURSINC-NanoVNA-H-Vector-Network-Analyzer/dp/B07Z5VY7B6)( * ) - or better
-- [TinySA ](https://www.amazon.com/Portable-TinySA-Spectrum-Frequency-Generator/dp/B08FB5XT7B)
-- [IDC Crimp Tool](https://www.amazon.com/dp/B07V42WYNB) - If you want to make your own cables (highly recommended)
-- [IDC Ribbon Cable](https://www.amazon.com/dp/B01NC2L2WB) - If you want to make your own cables 
-- [LCR Meter ](https://www.amazon.com/FNIRSI-LC1020E-Capacitor-Component-Calibration/dp/B0FL7QG7MX) - Something that you can use to test the coils you need to make
+- Good soldering iron ( * ) or better a soldering station such as this [WEP 882D](https://www.amazon.com/WEP-882D-Soldering-Tweezers-Desoldering/dp/B0BX5KXBPD/?tag=boardsandkits-20)
+- Solder Paste - for using hot air on SMD parts [Wonderway Sn42/Bi58 T4 Lead Free Solder Paste No Clean, 138℃ Melting Point (30g)](https://www.amazon.com/dp/B0BLSJQPR6/?tag=boardsandkits-20)
+- Solder Wick - To remove excess solder or for removing thru-hole parts [Desoldering Wick Braid Remover](https://www.amazon.com/dp/B094GZ6CPZ/?tag=boardsandkits-20)
+- Good pair of tweezers - I like the curved tip [Precision Titanium Alloy Tweezers for Electronics Repair](https://www.amazon.com/dp/B0D6RRJNRQ/?tag=boardsandkits-20)
+-  Power Supply - You can use an ordinary power 12V supply, but I like to have something where I can control the max current in case I have a short.  [DE Regulated Power Supply](https://www.amazon.com/Adjustable-Switching-Regulated-Adjustments-Jesverty/dp/B09YSJQWRG/?tag=boardsandkits-20)
+- [Circuit Board Holder](https://www.amazon.com/dp/B0F9SJGNWR/?tag=boardsandkits-20) 
+- [Magnifying Lamp](https://www.amazon.com/dp/B0C5MC6QNW/?tag=boardsandkits-20)
+- Decent Oscilloscope ( * ) - I have this [one](https://www.amazon.com/Siglent-Technologies-SDS1202X-Oscilloscope-Channels/dp/B06XZML6RD/?tag=boardsandkits-20)  but cheaper would work too. 100Mhz or better (Ask what other people are using on the Group.io site)
+- [Nano VNA ](https://www.amazon.com/AURSINC-NanoVNA-H-Vector-Network-Analyzer/dp/B07Z5VY7B6/?tag=boardsandkits-20)( * ) - or better
+- [TinySA ](https://www.amazon.com/Portable-TinySA-Spectrum-Frequency-Generator/dp/B08FB5XT7B/?tag=boardsandkits-20)
+- [IDC Crimp Tool](https://www.amazon.com/dp/B07V42WYNB/?tag=boardsandkits-20) - If you want to make your own cables (highly recommended)
+- [IDC Ribbon Cable](https://www.amazon.com/dp/B01NC2L2WB/?tag=boardsandkits-20) - If you want to make your own cables 
+- [LCR Meter ](https://www.amazon.com/FNIRSI-LC1020E-Capacitor-Component-Calibration/dp/B0FL7QG7MX/?tag=boardsandkits-20) - Something that you can use to test the coils you need to make
 
 ## Note: Buying Parts 
 
