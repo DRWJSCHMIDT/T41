@@ -28379,7 +28379,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "T41_Library:SOIC-16_3.9x9.9mm_P1.27mm"
 			(at 377.19 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -35746,7 +35746,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "T41_Library:SOIC-16_3.9x9.9mm_P1.27mm"
 			(at 377.19 177.8 0)
 			(hide yes)
 			(show_name no)

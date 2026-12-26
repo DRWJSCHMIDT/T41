@@ -11,3 +11,28 @@ T41_V012_Files/T41_V012_PCBs/T41_V012_PCBs_KiCad/T41-RF-board-DualClock-daughter
 T41_KiCad_Library/T41_Library.bak
 *fp-info-cache
 *jlcpcb/
+
+# --- KiCad: applies to every project in this repo ---
+# Automatic backups and local history
+*-backups/
+.history/
+*.bak
+*.bck
+*-bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+
+# Lock, autosave and temporary files
+*.lck
+_autosave-*
+\#auto_saved_files\#
+*-save.pro
+*-save.kicad_pcb
+*.tmp
+*~
+~$*
+
+# Per-user view settings and caches
+*.kicad_prl
+fp-info-cache
