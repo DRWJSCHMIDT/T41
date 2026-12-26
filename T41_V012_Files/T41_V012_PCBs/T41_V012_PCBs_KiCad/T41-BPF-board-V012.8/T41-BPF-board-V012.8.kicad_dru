@@ -1,0 +1,10 @@
+(version 1)
+(rule "Relay pad spacing"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('K*') && B.memberOfFootprint('K*')")
+  (constraint clearance (min 0.6mm)))
+(rule "K19 bypass tracks"
+  (condition "A.Type == 'Track' && A.NetName == '/RFOUT' && A.Width == 0.7mm && A.Start_X > 76mm && A.Start_X < 133mm && A.Start_Y > 97mm && A.Start_Y < 109mm && B.Type != 'Zone'")
+  (constraint clearance (min 0.5mm)))
+(rule "K19 bypass vias"
+  (condition "A.Type == 'Via' && A.NetName == '/RFOUT' && A.Position_X > 88mm && A.Position_X < 118mm && A.Position_Y > 107mm && A.Position_Y < 109mm && B.Type != 'Zone'")
+  (constraint clearance (min 0.5mm)))

@@ -1,0 +1,8 @@
+(version 1)
+(rule "Relay pad spacing"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('K*') && B.memberOfFootprint('K*')")
+  (constraint clearance (min 0.6mm)))
+(rule "Keep ground plane whole around RF pins"
+  (layer "In2.Cu")
+  (condition "A.Type == 'Zone' || B.Type == 'Zone'")
+  (constraint clearance (min 0.5mm)))
